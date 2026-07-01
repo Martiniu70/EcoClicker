@@ -1,0 +1,806 @@
+fileFormatVersion: 2
+guid: 77b39335be4d0ed44941b8ae9b76eb86
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8835747246216064274
+    second: Tap Center_0
+  - first:
+      213: -4935520734271553924
+    second: Tap Center_1
+  - first:
+      213: -7148320036671593483
+    second: Tap Center_2
+  - first:
+      213: 196327992608334576
+    second: Tap Center_3
+  - first:
+      213: -2818884903346019738
+    second: Tap Center_4
+  - first:
+      213: -6089800980485576194
+    second: Tap Center_5
+  - first:
+      213: 1324632104047586318
+    second: Tap Center_6
+  - first:
+      213: -2534716354415093279
+    second: Tap Center_7
+  - first:
+      213: -7848006663797220499
+    second: Tap Center_8
+  - first:
+      213: -164851201523849446
+    second: Tap Center_9
+  - first:
+      213: 4521633327471039171
+    second: Tap Center_10
+  - first:
+      213: 6487240466588042067
+    second: Tap Center_11
+  - first:
+      213: -1196264164493590614
+    second: Tap Center_12
+  - first:
+      213: -8461673313215764094
+    second: Tap Center_13
+  - first:
+      213: 4470267568559803281
+    second: Tap Center_14
+  - first:
+      213: -7290426527675933339
+    second: Tap Center_15
+  - first:
+      213: 7965735539559858712
+    second: Tap Center_16
+  - first:
+      213: 464867295505511592
+    second: Tap Center_17
+  - first:
+      213: 1645662328206334368
+    second: Tap Center_18
+  - first:
+      213: 8482324857595527066
+    second: Tap Center_19
+  - first:
+      213: -6946112187312640012
+    second: Tap Center_20
+  - first:
+      213: -1161165217326373235
+    second: Tap Center_21
+  - first:
+      213: 6847952979600652793
+    second: Tap Center_22
+  - first:
+      213: -6483712200297489085
+    second: Tap Center_23
+  - first:
+      213: 1641600059030950888
+    second: Tap Center_24
+  - first:
+      213: -6968110622167810820
+    second: Tap Center_25
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Tap Center_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1643
+        width: 509
+        height: 757
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21d28df7e41ee9a70800000000000000
+      internalID: 8835747246216064274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tap Center_1
+      rect:
+        serializedVersion: 2
+        x: 515
+        y: 1707
+        width: 24
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7e3b2caa02818bb0800000000000000
+      internalID: -4935520734271553924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tap Center_2
+      rect:
+        serializedVersion: 2
+        x: 724
+        y: 1558
+        width: 39
+        height: 197
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f3e161dcc01ccc90800000000000000
+      internalID: -7148320036671593483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tap Center_3
+      rect:
+        serializedVersion: 2
+        x: 900
+        y: 1672
+        width: 441
+        height: 728
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f2a2e2e44f79b200800000000000000
+      internalID: 196327992608334576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tap Center_4
+      rect:
+        serializedVersion: 2
+        x: 418
+        y: 1489
+        width: 114
+        height: 186
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66269519d1f41e8d0800000000000000
+      internalID: -2818884903346019738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tap Center_5
+      rect:
+        serializedVersion: 2
+        x: 514
+        y: 1528
+        width: 56
+        height: 145
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef9e45df54eac7ba0800000000000000
+      internalID: -6089800980485576194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tap Center_6
+      rect:
+        serializedVersion: 2
+        x: 660
+        y: 1649
+        width: 17
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0ca5d361e9026210800000000000000
+      internalID: 1324632104047586318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tap Center_7
+      rect:
+        serializedVersion: 2
+        x: 778
+        y: 1571
+        width: 37
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e917b8b7e0e2dcd0800000000000000
+      internalID: -2534716354415093279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tap Center_8
+      rect:
+        serializedVersion: 2
+        x: 791
+        y: 1493
+        width: 92
+        height: 185
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6bd7711587461390800000000000000
+      internalID: -7848006663797220499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tap Center_9
+      rect:
+        serializedVersion: 2
+        x: 918
+        y: 1617
+        width: 29
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a17ef54a4b456bdf0800000000000000
+      internalID: -164851201523849446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tap Center_10
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1341
+        height: 1621
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c29a700e8110ce30800000000000000
+      internalID: 4521633327471039171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tap Center_11
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 1501
+        width: 111
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 353058f55de470a50800000000000000
+      internalID: 6487240466588042067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tap Center_12
+      rect:
+        serializedVersion: 2
+        x: 985
+        y: 1477
+        width: 98
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aaf74d99414066fe0800000000000000
+      internalID: -1196264164493590614
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tap Center_13
+      rect:
+        serializedVersion: 2
+        x: 1046
+        y: 1552
+        width: 61
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2892f5814f8129a80800000000000000
+      internalID: -8461673313215764094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tap Center_14
+      rect:
+        serializedVersion: 2
+        x: 334
+        y: 1382
+        width: 119
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19bc4fa4ba4990e30800000000000000
+      internalID: 4470267568559803281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tap Center_15
+      rect:
+        serializedVersion: 2
+        x: 859
+        y: 1410
+        width: 152
+        height: 131
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56d9acc03b333da90800000000000000
+      internalID: -7290426527675933339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tap Center_16
+      rect:
+        serializedVersion: 2
+        x: 978
+        y: 1412
+        width: 35
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8128b2ad44afb8e60800000000000000
+      internalID: 7965735539559858712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tap Center_17
+      rect:
+        serializedVersion: 2
+        x: 1006
+        y: 1390
+        width: 23
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a47d40a75a837600800000000000000
+      internalID: 464867295505511592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tap Center_18
+      rect:
+        serializedVersion: 2
+        x: 1086
+        y: 1360
+        width: 122
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a91bfc1b2196d610800000000000000
+      internalID: 1645662328206334368
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tap Center_19
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 1318
+        width: 123
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9f7276448547b570800000000000000
+      internalID: 8482324857595527066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tap Center_20
+      rect:
+        serializedVersion: 2
+        x: 309
+        y: 1329
+        width: 25
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ffe73984c37a9f90800000000000000
+      internalID: -6946112187312640012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tap Center_21
+      rect:
+        serializedVersion: 2
+        x: 354
+        y: 1317
+        width: 94
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d86e8bf0366b2efe0800000000000000
+      internalID: -1161165217326373235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tap Center_22
+      rect:
+        serializedVersion: 2
+        x: 943
+        y: 1289
+        width: 151
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f9bca3f3f0d80f50800000000000000
+      internalID: 6847952979600652793
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tap Center_23
+      rect:
+        serializedVersion: 2
+        x: 259
+        y: 1259
+        width: 151
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34dd6632b1a3506a0800000000000000
+      internalID: -6483712200297489085
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tap Center_24
+      rect:
+        serializedVersion: 2
+        x: 996
+        y: 1215
+        width: 20
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e3dccd5e8228c610800000000000000
+      internalID: 1641600059030950888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tap Center_25
+      rect:
+        serializedVersion: 2
+        x: 323
+        y: 1131
+        width: 28
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfcbf0ace4c4c4f90800000000000000
+      internalID: -6968110622167810820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Tap Center_0: 8835747246216064274
+      Tap Center_1: -4935520734271553924
+      Tap Center_10: 4521633327471039171
+      Tap Center_11: 6487240466588042067
+      Tap Center_12: -1196264164493590614
+      Tap Center_13: -8461673313215764094
+      Tap Center_14: 4470267568559803281
+      Tap Center_15: -7290426527675933339
+      Tap Center_16: 7965735539559858712
+      Tap Center_17: 464867295505511592
+      Tap Center_18: 1645662328206334368
+      Tap Center_19: 8482324857595527066
+      Tap Center_2: -7148320036671593483
+      Tap Center_20: -6946112187312640012
+      Tap Center_21: -1161165217326373235
+      Tap Center_22: 6847952979600652793
+      Tap Center_23: -6483712200297489085
+      Tap Center_24: 1641600059030950888
+      Tap Center_25: -6968110622167810820
+      Tap Center_3: 196327992608334576
+      Tap Center_4: -2818884903346019738
+      Tap Center_5: -6089800980485576194
+      Tap Center_6: 1324632104047586318
+      Tap Center_7: -2534716354415093279
+      Tap Center_8: -7848006663797220499
+      Tap Center_9: -164851201523849446
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
